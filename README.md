@@ -4,6 +4,9 @@
 
 Solo Operator Skills is a collection of agent skills distilled from the day-to-day operating rules of a real solo business: an online store, a book and audiobook catalog, a podcast network, and dozens of social profiles — all run by one person working with AI agents. These aren't theories about how agents *should* work. They're the rules that survived contact with production: the verification habits, shipping discipline, and retry logic that keep a one-person operation from quietly breaking.
 
+## Pro Pack
+The free playbooks above state the rules. **Solo Operator Skills — Pro Pack** is the rules in full working form — complete procedures, exact checklists, copy-paste templates, and worked examples, plus a closing chapter on running the whole system and a quick-reference checklist appendix. 65-page PDF guide + all eight playbooks as installable SKILL.md files. **$15.99** at https://inkiq.shop/product/solo-operator-skills-pro-pack-ebook-skill-files/?utm_source=github&utm_medium=referral&utm_campaign=solo-operator-skills-pro
+
 ## Who it's for
 
 - Solo founders and creators using AI agents (Claude Code, Codex, Cursor, or any skills-compatible agent) to run real operations
